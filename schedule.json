@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-09T06:00:39+02:00",
+ "generated": "2026-12-09T13:01:17+02:00",
  "source": "https://swrailway.gov.ua/timetable/eltrain/",
  "horizon": {
   "from": "2026-12-09",
@@ -4332,7 +4332,7 @@
   }
  },
  "stats": {
-  "requests": 70,
+  "requests": 74,
   "skipped_days": 0,
   "busy_hits": 0,
   "trains": 21,
