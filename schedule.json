@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-18T07:40:33+02:00",
+ "generated": "2026-12-18T13:29:07+02:00",
  "source": "https://swrailway.gov.ua/timetable/eltrain/",
  "horizon": {
   "from": "2026-12-18",
@@ -4329,12 +4329,11 @@
   }
  },
  "stats": {
-  "requests": 42,
+  "requests": 22,
   "skipped_days": 0,
   "busy_hits": 0,
   "trains": 21,
-  "route": "Mini App (телефон користувача)",
-  "errors": [],
-  "source": "mini app"
+  "route": "https://merefa-uz-gateway.stanislav-perec.workers.dev/fetch?url={url}",
+  "errors": []
  }
 }
