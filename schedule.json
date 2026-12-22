@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-22T06:10:03+02:00",
+ "generated": "2026-12-22T13:17:54+02:00",
  "source": "https://swrailway.gov.ua/timetable/eltrain/",
  "horizon": {
   "from": "2026-12-22",
@@ -4319,9 +4319,9 @@
   }
  },
  "stats": {
-  "requests": 28,
+  "requests": 26,
   "skipped_days": 0,
-  "busy_hits": 2,
+  "busy_hits": 0,
   "trains": 18,
   "route": "https://merefa-uz-gateway.stanislav-perec.workers.dev/fetch?url={url}",
   "errors": []
