@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T04:00:45+02:00",
- "since": "2027-01-01T16:00+02:00",
+ "generated": "2027-01-02T07:24:17+02:00",
+ "since": "2027-01-01T19:24+02:00",
  "channel": "https://t.me/UZprymisky",
  "items": [
   {
@@ -37,7 +37,7 @@
   }
  ],
  "stats": {
-  "posts_scanned": 39,
-  "pages": 2
+  "posts_scanned": 43,
+  "pages": 3
  }
 }
